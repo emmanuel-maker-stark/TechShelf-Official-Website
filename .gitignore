@@ -1,0 +1,7 @@
+.vercel/
+.playwright-cli/
+output/playwright/
+.env
+.env.*
+!.env.example
+*recovery-codes*.txt
